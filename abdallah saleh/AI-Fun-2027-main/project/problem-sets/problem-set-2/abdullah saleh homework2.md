@@ -10,6 +10,4 @@ If artificial intelligence could do everything, what would be the role of humans
 
 ## 2. Answer
 
-Even if AI could do everything, we would still have to decide what we want it to do and why. For example, AI could design an entire city, but the people who live there decide what kind of place they want to call home.
-
-Our value also goes beyond what we can do. We care about our friends because of who they are and the lives we share with them.
+AI can do many tasks on its own, but people still build, maintain, and fix the systems it depends on. For example, if a hospital’s AI system stops working because a server fails, engineers can repair the server while doctors continue caring for patients. And when the system is working, doctors still have to check whether its recommendations make sense for each patient. People keep the technology running and take responsibility for the decisions made with it.
